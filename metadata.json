@@ -1,0 +1,5 @@
+{
+  "name": "PackTrack AI - 包材庫存智控系統",
+  "description": "一個專業的包材物料進出入庫及儲位管理系統，整合 AI 智慧分析、庫存預警與視覺化儲位查詢。",
+  "requestFramePermissions": []
+}
